@@ -87,7 +87,7 @@ The first practical step costs nothing: find out whether the drives are already 
 ## Run it yourself
 
 ```bash
-git clone <this repo>
+git clone https://github.com/OmobolajiOgunleye/pump-decision-lab.git
 cd pump-decision-lab
 pip install -r requirements.txt
 
@@ -116,9 +116,9 @@ calculator.py   command-line tool for your own numbers
 
 ## Assumptions and limitations (please read)
 
-- **All costs, wear-out parameters and the CO2 factor are illustrative placeholders** in `config.py`. Replace them with a real plant's figures before drawing conclusions about it.
-- **Units are assumed** (pressure in psi, flow in m3/h, pressure treated as the rise across the pump) because the file does not state them. Change them in `Assumptions`.
-- **`Operational_Hours` is treated as time since the last overhaul.** If it means age since commissioning, the wear-curve placement changes.
+- All costs, wear-out parameters and the CO2 factor are assumptions stated openly in config.py. Replace them with a real plant's figures before drawing conclusions about it.
+- Units are assumed (pressure in psi, flow in m3/h, pressure treated as the rise across the pump) because the file does not state them. Change them in `Assumptions`.
+- `Operational_Hours` is treated as time since the last overhaul. If it means age since commissioning, the wear-curve placement changes.
 - The five pumps are treated as identical in wear-out behaviour.
 - The speed-cap saving is a **screening estimate**: it assumes friction dominates the system and that the process can accept the lower flow.
 - Vibration limits are ISO 10816-3-style, for illustration. Check the current standard for your machine class.
@@ -131,12 +131,5 @@ calculator.py   command-line tool for your own numbers
 3. Measure electrical power directly instead of estimating it.
 4. Add pump curves to see how far each pump runs from its best efficiency point.
 
-## Glossary
 
-- **Weibull distribution**: a standard model for how equipment wears out over time.
-- **Affinity laws**: rules linking pump speed to flow (proportional) and power (cube).
-- **VFD (variable-frequency drive)**: electronics that let a motor run at any speed.
-- **NPV (net present value)**: total future savings, discounted for time, minus the upfront cost. Positive means worth doing.
-- **Payback**: years until savings repay the investment.
-
-*Built by [Your Name]. Licensed under MIT.*
+*Built by Ogunleye Omobolaji. Licensed under MIT.*
