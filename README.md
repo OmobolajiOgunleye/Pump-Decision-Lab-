@@ -10,7 +10,7 @@ Built with: pandas, NumPy, SciPy and Matplotlib (plus pytest for tests). All mon
 
 The one-minute version
 
-| # | Question | Answer |
+| S/N | Question | Answer |
 |---|---|---|
 | 1 | How often should a pump be serviced to spend the least overall? | About every **1,946 running hours**, and sooner if failure risk passes **8%**. Servicing at that interval costs about **₦20.5m per pump per year**, against **₦54.4m** if pumps run to failure. |
 | 2 | Where does the fleet sit today? | **81% of readings** are at operating hours beyond that interval, where each extra hour costs several times more than servicing would. |
@@ -93,10 +93,6 @@ pip install -r requirements.txt
 
 python run_all.py     # runs everything: prints the full results report and rebuilds every chart
 pytest                # 16 tests that check the maths by hand
-
-# Quick answers for YOUR numbers (naira):
-python calculator.py maintenance --pm-cost 2960000 --failure-cost 36200000
-python calculator.py energy --flow 10 --pressure 200 --tariff 209.5
 ```
 
 Optional: `notebooks/pump_decision_lab.ipynb` is the same analysis as a guided walkthrough for people who prefer Jupyter.
@@ -111,7 +107,6 @@ run_all.py      one command: full report in the terminal + charts in docs/figure
 notebooks/   optional guided walkthrough
 docs/        charts and results.json
 tests/       hand-checked maths
-calculator.py   command-line tool for your own numbers
 ```
 
 ## Assumptions and limitations (please read)
