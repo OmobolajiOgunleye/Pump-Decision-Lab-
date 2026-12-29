@@ -4,11 +4,11 @@ When is pump maintenance worth paying for, and how should the pumps be run to sa
 
 A reproducible Python project that puts naira figures on two costs a plant lives with: pumps that fail, and pumps that use more electricity than they need. It uses the Large Industrial Pump Maintenance Dataset (5 pumps, 20,000 readings of temperature, vibration, pressure, flow, RPM and operating hours).
 
-Built with: **pandas, NumPy, SciPy and Matplotlib** (plus pytest for tests). All money is in **Nigerian naira (₦)**.
+Built with: pandas, NumPy, SciPy and Matplotlib (plus pytest for tests). All money is in Nigerian naira (₦).
 
 ---
 
-## The one-minute version
+The one-minute version
 
 | # | Question | Answer |
 |---|---|---|
@@ -19,7 +19,7 @@ Built with: **pandas, NumPy, SciPy and Matplotlib** (plus pytest for tests). All
 
 **Every naira figure uses placeholder costs** (they live in one file you can edit). The point is the method, which works unchanged on a real plant's numbers.
 
-## Do these pumps use variable-speed drives?
+ Do these pumps use variable-speed drives?
 
 The RPM column spreads evenly from 1,000 to 3,000. A motor connected straight to the 50 Hz grid runs at an almost fixed speed (about 2,950 RPM for a 2-pole motor, 1,475 for a 4-pole), so speeds this varied point to **speed-controlled operation**, most commonly a variable-frequency drive (VFD). Engines, turbines and fluid couplings can also vary speed, so the data suggests a VFD but cannot prove it. The nameplate, motor control centre or P&ID would confirm it. The answer changes the investment case a lot, so the energy analysis evaluates both situations.
 
