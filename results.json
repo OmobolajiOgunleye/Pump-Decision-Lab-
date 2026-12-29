@@ -1,0 +1,43 @@
+{
+  "data": {
+    "rows": 20000,
+    "pumps": 5,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "maintenance_flag_rate": 0.4984
+  },
+  "pm_cost": 2960000.0,
+  "failure_cost": 36200000.0,
+  "break_even_risk": 0.08176795580110498,
+  "optimal_interval_h": 1945.5481943242223,
+  "annual_cost_per_pump_run_to_failure": 54399453.36945894,
+  "annual_cost_per_pump_optimal": 20458598.46987269,
+  "fleet_annual_saving_from_maintenance": 169704274.49793127,
+  "share_of_readings_beyond_interval": 0.80935,
+  "fleet_electricity_cost": 59817280.06987049,
+  "fleet_mwh": 285.5240098800501,
+  "fleet_co2_t": 142.76200494002504,
+  "speed_cap_rpm": 2399.932146989299,
+  "speed_cap_share_of_time": 0.30095,
+  "speed_cap_saving_fraction": 0.08549054883953804,
+  "speed_cap_saving_ngn": 5113812.103261589,
+  "speed_cap_saved_mwh": 24.409604311511163,
+  "speed_cap_saved_co2_t": 12.204802155755582,
+  "speed_cap_flow_given_up": 0.032688736458061064,
+  "investment_cases": [
+    {
+      "case": "Drives already fitted (setpoint change)",
+      "investment": 1750000.0,
+      "saving_per_year": 5113812.103261589,
+      "payback_years": 0.34221046152318546,
+      "npv": 14241765.015861575
+    },
+    {
+      "case": "Drives must be retrofitted",
+      "investment": 21000000.0,
+      "saving_per_year": 5113812.103261589,
+      "payback_years": 4.106525538278225,
+      "npv": -5008234.984138425
+    }
+  ]
+}
