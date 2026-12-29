@@ -1,8 +1,8 @@
-# Pump Decision Lab
+Pump Decision Lab
 
-**When is pump maintenance worth paying for, and how should the pumps be run to save money and energy?**
+When is pump maintenance worth paying for, and how should the pumps be run to save money and energy?
 
-A reproducible **Python** project that puts naira figures on two costs a plant lives with: pumps that fail, and pumps that use more electricity than they need. It uses the Large Industrial Pump Maintenance Dataset (5 pumps, 20,000 readings of temperature, vibration, pressure, flow, RPM and operating hours).
+A reproducible Python project that puts naira figures on two costs a plant lives with: pumps that fail, and pumps that use more electricity than they need. It uses the Large Industrial Pump Maintenance Dataset (5 pumps, 20,000 readings of temperature, vibration, pressure, flow, RPM and operating hours).
 
 Built with: **pandas, NumPy, SciPy and Matplotlib** (plus pytest for tests). All money is in **Nigerian naira (₦)**.
 
